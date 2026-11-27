@@ -51,8 +51,6 @@ Diese Route wird von JavaScript im Hintergrund benutzt. Sie verarbeitet die Akti
 
 ## Screenshot der Hauptseite
 
-Hier soll ein Screenshot von der einfachen Hauptseite eingefügt werden:
-
 ![Screenshot der Hauptseite](main-page.png)
 
 Dafür das Programm starten, die Hauptseite im Browser öffnen und ein Bildschirmfoto als `main-page.png` in diesen Ordner speichern.
